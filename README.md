@@ -1,4 +1,4 @@
-#EGFR Inhibitor Activity Prediction with Interpretable ML
+# EGFR Inhibitor Activity Prediction with Interpretable ML
 
 **TL;DR:** Predicted pIC50 of 5,588 EGFR inhibitors from molecular structure (Morgan fingerprints + XGBoost / Random Forest). Scaffold-split R² = 0.44, versus 0.68 with a random split. SHAP highlighted substructures consistent with known EGFR inhibitor motifs.
 
